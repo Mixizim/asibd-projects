@@ -97,14 +97,14 @@
 
 								       <label>Email:</label><br/>
 
-								       <input type="text" id="email"name="email" placeholder="Email do Utilizador" required><br/>
+								       <input type="text" id="email"name="email" placeholder="email@example.com" required><br/>
 
                                                                 </div>
                                                                 <div> 
 
 									<label>Aniversario:</label><br/>
 								
-                                                                        <input type="text" id="bith_date"name="buth_date" placeholder="Nascimento do Utilizador" required><br/>
+                                                                        <input type="text" id="bith_date"name="buth_date" placeholder="DD/MM/YYYY" required><br/>
 
 								</div>
 								<div>
@@ -118,6 +118,52 @@
 
 
 									</div>
+									
+									<div>
+										<p>Assuntos do Contacto</p>
+										<input type="checkbox" id="info_modules" name="summary" value="Informaçoes sobre modulos">
+										<label for="info_modules"> Informaçao dos modulos</label><br>
+										<input type="checkbox" id="entry_profile" name="summary" value="perfil de entrada">
+										<label for="entry_profile">Perfil de entrada</label><br>
+										<input type="checkbox" id="program" name="summary" value="Informaçao do plano formativo">
+										<label for="program">Informaçao do plano formativo</label>
+
+									</div>
+									<div>
+										<select ide="nactionality" name="nactionality">
+											<option value="">Selecione uma opsao</option>
+											<option value="Cabo-verdiano">Cabo Verde</option>
+											<option value="Portugues">Portugal</option>
+											<option value="Brasileiro">Brazil</option>
+											<option value="Ingles">Inglaterra</option>
+											<option value="Frances">França</option>
+											<option value="Chines">China</option>
+											<option value="Alemao">Alemanha</option>
+											<option value="Japones">Japao</option>
+										</select>
+									</div>
+									
+									<div>
+
+                                                                              <label>Mensagem:</label>
+									      <textarea id="message" rows="4" cols="50" placeholder="Por favor escreva a sua mensagem de forma breve e clara"></textarea><br></br>
+									      </div>
+
+									      <div>
+
+                                                                                <label for="attachement">Pague um Arquivo</label>
+										<input type="file" id="attachement" name="attachement"><br></br>
+
+									      </div>
+
+									      <div>
+
+										<input type="submit" value="enviar">
+                                                                                <input type="reset" value="limpar os campos">
+
+									      </div>
+
+									      </div>
 
 								</form>
 						</div>
