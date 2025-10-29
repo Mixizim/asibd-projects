@@ -1,16 +1,19 @@
-p{
-	color: green;
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	color: #242625;
+
+	nav {
+		background-color: #edf9f1;
 }
 
-nav{
-
-	background-color: purple;
-
-}
-
-.main-content{
-
-
-	background-color: yellow;
+.main.container{
+       font-size: 16px;
+       padding: 20px;
+       margin:20px, 0px;
+       }       
+.main.container{
+       
 
 }
