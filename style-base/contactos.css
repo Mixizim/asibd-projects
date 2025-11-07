@@ -1,4 +1,4 @@
-div p{
+/*div p{
      
       font-size: 18px;
       color: darkgrey;
@@ -66,6 +66,32 @@ input:invalid{
 	border-color: green;
 }
 
+p:not(.destaque) {
+	color: lightgreen;
+}
+
+p::before {
+	content: ">>";
+	color: black;
+	background-color: pink;
+}
+
+p::after {
+	content: "<<";
+	color: black;
+	background-color: pink;
+}
+
 p:not(.importante){
 	color: blue;
+}*/
+
+input[required]{
+	border: 2px solid pink;
+}
+
+input[type="email"]{
+	background-color: pink;
+	font-size: 2px solid red;
+	color: pink;
 }

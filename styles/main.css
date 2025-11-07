@@ -1,0 +1,55 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #242625;
+}
+
+body {
+	font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+	background-color: #edf9f1;
+i}
+
+p, ul {
+	border: 4px solid green;
+	padding: 12px;
+}
+
+ul {
+	margin: 0px;
+	display: flex;
+	list-style: none;
+}
+
+nav ul li {
+	padding: 5px;
+	background-color: lightgrey;
+}
+
+.main-container {
+	font-size: 18px;
+	padding: 22px;
+	margin: 22px, 1px;
+}
+
+.cinza-container {
+	color: #c7ccca;
+}
+
+.title {
+	font-size: 26px;
+	color: #33C480;
+}
+
+.banner {
+	padding-left: 6px;
+	padding-right: 5px;
+	padding-bottom: 10px;
+	padding-top: 20px;
+	width: 100%;
+        height: 70px;
+        background-color: lightgrey;
+}	
