@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <title>Curso de ASIBD-EICM_GDC</title>
+     <meta charset="UTF-8">
+     <link rel="stylesheet" type="text/css" href="./styles/main.css">
+  </head>
+   <!--Divisao do bloco, responsavel por representar os coneudos no navegador  -->
+    <body>
+     <header> 
+      <nav>
+       <div>
+        <img width ="120" alt="Logo do Curso" src="./resources/images/Logoo.png" />
+        </div>
+         <div>
+          <ul class="list-items">
+        <li> <a href="/">HOME</a></li>
+        <li> <a href="./Contactos.html">Contactos</a></li>
+        <li> <a href="./Modulos.html">Modulos</a></li>
+        <li> <a href="./Dinamicas.html">Dinamicas</a></li>
+            <li> <a href="./Professores.html">Professores</a></li>
+          </ul>
+         </div>
+    </div>
+       </nav>
+      </header>
+     <main class="main-content" id="main-content">
+    <section class="main-container">
+        <div class="banner">
+        <h1>Seja muito bem vindo ao curso de Adminstracao de sistemas informaticos e de base de dados!</h1>
+            <h3>Curso pertencente as areas das TIC's</h3>
+        </div>
+            <hr>        </hr>
+            <p>O curso de Administração de Sistemas Informáticos e Bases de Dados (ASIBD) forma profissionais capazes de conceber, desenvolver e gerir sistemas informáticos complexos, combinando uma forte base em matemática, eletrónica e programação com competências práticas em software, redes e segurança. Ao longo da formação, os estudantes aprendem a analisar problemas reais e a criar soluções tecnológicas inovadoras, desde aplicações móveis e sistemas embebidos até infraestruturas de rede e plataformas web.
+            </p>
+            
+            <p>Além da componente técnica, o curso promove o pensamento crítico, o trabalho em equipa e a capacidade de adaptação a novas tecnologias, preparando os futuros engenheiros para enfrentar os desafios de um setor em constante evolução. A formação inclui projetos práticos, estágio profissional e contacto direto com ferramentas e metodologias utilizadas na indústria.
+            </p>
+            <p>No final, os diplomados estão aptos a atuar em diversas áreas da informática, como desenvolvimento de software, cibersegurança, inteligência artificial, sistemas distribuídos ou administração de redes. Trata-se de um curso exigente, mas recompensador, ideal para quem tem curiosidade, gosto pela tecnologia e vontade de criar soluções que impactem positivamente o mundo digital.
+            </p>
+        <div>
+         <img usemap="#Store_Link" width= "800" alt="Banner do Curso" src="./resources/images/Baner.png"/>
+          <map name="Store_link">
+            <area shape="rect" target="blank" alt="Link para a referencia do Oculos" title="Oculos Digital" href="https://www.amazon.com" coords="500,40,620,100">
+            <area shape="rect" target="blank" alt="Link para DacheBord" title="DechBord" href="https://store.epicgames.com/" coords="303,64,561,388">
+          </map>
+        </div>
+    <section class="main-container">
+        <div>
+         <p>Video de Apresentacao do Site</p>
+        </div>
+        <div>
+                                        <!-- Reproducao do video -->    
+          <video src="./resources/video/videoasibd.mp4" width="420" height="440" autoplay loop muted controls></video>
+        </div>
+    </section>
+
+
+    </section>
+        <!-- Seccao dos contactos -->
+	<section class="main-container contact-box">
+        <section class="cinza-container">
+        <h3>Entre em Contacto<h3>
+        <div>  
+        <dl>
+           <dt>asibd.eicm@gmail.com</dt>
+           <dd>Email Principal do Curso</dd>
+           <dt>233 53 30</dt>
+           <dd>Telefone oficial do Curso</dd>
+           </dl>
+           </div>
+    </section>
+
+            <!--Formulario Contactos-->
+           <div>
+        <form action="#" method="POST">
+          <div>
+           <label for="name">Nome:</label><br/>
+           <input type="text" id="name" name="name" placeholder="Nome do Utilizador" required><br></br>
+          </div>
+
+          <div>
+           <label for="Email">Email:</label><br/>
+                   <input type="text" id="Email" name="Email" placeholder="exemplo@gmail.com" required><br></br>
+         </div>
+
+         <div>
+          <label for="Birth">Birth:</label><br/>
+                  <input type="text" id="Birth" name="Birth" placeholder="DD/MM/YYYY" required><br></br>
+         </div>
+         <div>
+             <p>Genero</p>
+                  <input type="radio" id="male" name="gender" value="M">
+          <label for="male">Masculino</label><br>
+          <input type="radio" id="female" name="gender" value="F">
+                  <label for="female">Feminino</label><br>
+         </div>
+            
+         <div>
+          <p>Assuntos do Contacto</p>
+          <input type="checkbox" id="info_modules" name="summary" value="Informacao sobre Modulos">
+          <label for="info_modules"> Informacao sobre Modulos</label><br>
+          <input type="checkbox" id="entry_perfil" name="summary" value="Perfil de entrada">
+          <label for="entry_perfil">Perfil de Entrada</label><br>
+          <input type="checkbox" id="program" name="summary" value="Informacao do Plano formativo">
+          <label for="program">Informacao do Plano formativo</label>
+         </div>
+         
+         
+         <div>
+          <p>Selecione a sua Nacionalidade</p>
+          <select ide="nactionality" name="nactionality">
+            <option value="">Selecione uma Opcao</option>
+            <option value="Cabo Verdiano">Cabo Verdiano</option>
+            <option value="Portuguesa">Portuguesa</option>
+            <option value="Frances">Frances</option>
+            <option value="Brasileiro">Brasileiro</option>
+            <option value="Americano">Americano</option>
+          </select>
+         </div>
+
+         <div>
+           <label for="message">Mensagem:</label><br>
+           <textarea id="message" name="message" rows="4" cols="50" placeholder="Por Favor escreva a sua mensagem de forma clara e resumida"></textarea><br><br>
+         </div>
+
+         <div>
+          <label for="attachement">Carregue um Arquivo</label>
+          <input type="file" id="attachement" name="attachement"><br><br>
+         </div>
+
+         <div>
+          <input type="reset" value="Limpar os campos">
+          <input type="submit" value="Enviar">
+         </div>
+
+        </form>
+           </div>
+      </div>
+     </div>
+    </div>
+     </section>
+   </main>
+     <footer id="page-footer">
+    <hr>
+    <div>
+         <h1>Administracao de Sistemas Informaticos e Base de Dados</h1>    
+        <div>
+          <ul>
+        <li><a href="Telefone: +284 03 33">Telefone</a></li>
+        <li><a href="Email: asibdeicm.edu@gmail.com">Email</a></li>
+          </ul>
+             </div>
+          <div>
+        <div>
+         <h3>Ligacoes Uteis</h3>
+        </div>
+          </div>
+         <div>
+        <ul>
+         <li><a href="./resources/docs/planos.pdf" download="planos.pdf">Plano do Curso</li>
+         <li><a href="https://www.nosi.cv">NOSI</a><li>
+         <li><a href="https://www.Enapor.cv">ENAPOR</a></li>
+         <li><a href="https://www.portondinosilha.cv">Porton di nos Ilha</a></li>
+         <li><a href="https://minedu.gov.cv">Ministerio da Educacao<a/></li>
+        </ul>
+          </div>
+           <div>
+             <h3>Redes Sociais</h3>
+           </div>
+          <div>
+        <ul>
+         <li><a href="https://www.facebook.com">Facebook</a></li>
+         <li><a href="https://www.instragram.com">Instagram</a></li>
+         <li><a href="https://www.youtube.com">YouTube</a></li>
+         <li><a href="https://www.twitter.com">Twitter</a></li>
+        </ul>
+           </div>
+          <div>
+         <h3>Localizacao</h3>
+          <p>Praia Cabo Verde</p>
+           </div>
+          <div>
+         <h3>Termos e Politicas</h3>
+         </div>
+        <div>
+         <ul>
+          <li><a href="#">Politicas e Privacidade</a><li>
+         </ul>
+      </div>
+     </div>
+    </footer>
+     </body>
+</html>
+
+
+css
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*A esplicar*/
+    color: #242625;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+nav {   
+    background-color: #edf9f1;
+}
+
+    /*Temporario*/
+p, ul {
+    border: 3px;
+    padding: 10px;
+}
+
+ul {
+    list-style:none;
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+}
+
+nav ul li{
+    padding: 12px;
+}
+
+.main-container {
+        font-size: 16px;
+        padding: 20px;
+        margin:20px, 0px;
+}
+
+.banner {
+
+    /*padding-left: 5px;
+    padding-right: 50px;
+    padding-bottom: 10;
+    padding-top: 15px;*/
+    padding: 50px 50px 100px 100px;
+    width: 100%;
+    height: 200px;
+    background-color: lightgrey;
+}
+
+.cinza-container {
+        color: #c7ccca;
+}
+
+.title {
+    font-size: 24px;
+    color: #33C480;
+}
+
+.block {
+    /*display: inline;  */
+    /*display: block;   */
+    /*display: inline-block */
+}
