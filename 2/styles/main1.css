@@ -2,7 +2,7 @@
    margin: 0;
    padding: 0;
    box-sizing: border-box; /*a explicar...*/
-   color: #242625;c7cca
+   color: #242625;c7cca;
    }
 
  body{
@@ -10,7 +10,7 @@
    }
 
  nav {
-   background-color: #90EE90;
+   background-color: #00f9ff;
       }
 
 /*temporario*/
@@ -57,16 +57,17 @@
       font-size: 16px;
       padding: 20px;
       margin: 20px 0px;
-      background-color: lightgrey;
+      /*background-image: url("../resources/images/img5.jpg");*/
       }
 
 
  .main_container {
+      color: white;
       background-color: #c7ccca;
      }
 
  .main_container h3{
-      color: lightgreen;
+      color: lightblue;
      }
 
  .block{
@@ -81,10 +82,14 @@
          padding-right: 10px;
          padding-left: 5px;*/
          padding: 50px 50px 66px 99px;
-         width: 100%;
-	 height: 200px;
-         background-color: lightgreen;
-	 color: green;
-         margin: 10px;
-         border-radius: 70px; 70px;
+         width: 95%;
+         /*background-image: url("../resources/images/img2.jpg");*/
+	 background-image: linear-gradient(105deg, rgb(0 249 255 / 100%) 39%, rgb(51 56 57 / 100%) 96%);
+         font color: green;
+         margin-bottom: 40px;
+         border-radius: 40px 20px;
+	 ba
+
+
  }
+
