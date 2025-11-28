@@ -1,60 +1,103 @@
 *{
-         margin: 0;
-         padding: 0;
-         font-family: ;
-         box-sizing: border-box;
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
 }
 
 body{
-        color: 0000;
-        font-family: "Roboto", Arial, sans-serif;
+color: #000000;
+font-family: "Roboto", "Arial", "Sans-serif";
 }
 
 .container{
-        
-	position: relative;
-	left: 0;
-	top: 0;
-	margin: 40px 0;
-        width: 500px;
-        height: 290px;
-        border: dashed #999;
-        padding: 15px;
-        background-color: orange;
+width: 500px;
+height: 290px;
+border: dashed #999 2px;
+margin: 40px 0px;
+padding: 15px;
+background-color: lightgreen;
+position: absolute;
+bottom: 100px;
+right: 100px;
 }
 
 .box{
-        width: 120px;
-        height: 90px;
-        background-color: lightgreen;
-        position: relative;
-        top: 20px;
-        left: 40px;
-        border-radius: 10px;
-        padding: 10px
+width: 120px;
+height: 90px;
+background-color: lightgrey;
+position: absolute;
+padding: 10px;
+border-radius: 5px;
+top: 20px;
+left: 40px;
 }
 
 .emptybox{
-        width: 40px;
-        height: 40px;
-        background-color: green;
-        padding: 10px;
-        border-radius: 6px;
-        position: relative;
-        bottom: 0px;
-        top 20px;
-        left: 0px;
+width: 40px;
+height: 40px;
+background-color: purple;
+padding: 10px;
+border-radius: 6px;
 }
 
-.fixedarea{
+.fixed-area{
+padding: 15px 25px;
+background-color: #333;
+color: #ffff;
+border-radius: 8px;
+font-size: 14px;
+position: fixed;
+bottom: 20px;
+right: 20px;
+}
+.container2{
+border: 2px ;
+padding: 20px;
+max-width:  600px;
+}
 
-	padding: 15px 25px;
-	background-color: #333;
-	color: #fff;
-	border-radius: 8px;
-	font-size: 14px;
-	position: fixed;
-	bottom: 20px;
-	right: 20px;
+.titulo-sticky{
+position: sticky;
+top: 0px;
+background-color: #ffff;
+padding: 10px;
+font-size: 24px;
+border-bottom: 2px solid #cccc;
+}
 
+.caixa{
+display: block;
+padding: 50px;
+background-color: #039890;
+margin: 30px;
+width: 35%;
+transition:background-color 0.5s ease;
+transition:transform 1s ease;
+}
+
+
+.caixa-hover{
+transform: scale(1.2);
+background-color: purple;
+border-radius: 10px;
+box-shadow: 10px 10px 20px black;
+}
+
+.caixa2{
+width: 45%;
+margin: 30px;
+display: block;
+padding: 20px;
+background-color: #00fdd0;
+transition: transform 0.4s ease, box-shadow 0.4s;
+font-size: center;
+}
+
+.caixa2-hover{
+background: purple;
+display: block;
+margin: 10px;
+padding: 10px;
+transform: translateY(-10px);
+box-shadow: 0 10px 20px rgba(0,0,0,0.25);
 }
