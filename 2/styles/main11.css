@@ -1,0 +1,123 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; /*a explicar...*/
+   color: black;
+   }
+
+ body{
+   font-family: sans-serif;
+   }
+
+ nav {
+   background-color: lightgreen;
+      }
+
+/*temporario*/
+
+ p, ul{
+      padding: 10px;
+      }
+
+ ul{
+
+      padding: 20px;
+      margin: 10px;
+      display: flex;
+      list-style: none;
+      align: center;
+ }
+
+.list-items li{
+        margin: 4px;
+
+}
+
+
+ .list-items a{
+         background-color: #98FB98;
+         color: 006400;
+         text-decoration: none;
+         padding: 15px; 20px;
+         border-radius: 70px; 70px;
+         border-color: 0000;
+         margin: 5px;
+         justify-content: center;
+         border-bottom: 2px solid #313b44;
+
+ }
+
+.list-items a:hover {
+        color: white;
+        background-color: darkgreen;
+        border-bottom: 3px solid white;
+}
+
+ .main-container {
+      font-size: 16px;
+      padding: 20px;
+      margin: 20px 0px;
+      /*background-image: url("../resources/images/img5.jpg");*/
+      }
+
+
+ .main_container {
+      color: white;
+      background-color: #c7ccca;
+     }
+
+ .main_container h3{
+      color: lightblue;
+     }
+
+ .block{
+         /*display: inline;*/
+         /*display: block;*/
+         display: inline-block;
+ }
+
+ .banner{
+         /* padding-top: 15px;
+         padding-bottom: 40px;
+         padding-right: 10px;
+         padding-left: 5px;*/
+         padding: 50px 50px 66px 99px;
+         width: 95%;
+         /*background-image: url("../resources/images/img2.jpg");*/
+         background-color: lightgreen; 
+         font color: green;
+         margin-bottom: 40px;
+         border-radius: 40px 20px;
+         box-shadow: 10px 6px 8px green; 
+
+
+ }
+
+p{
+        color: black;
+	/*font-family: 'Times New Roman', Times, serif;*/
+        font-family:'Roboto', Roboto, sans-serif;
+	text-align:justify;
+ 	font-size:1.5em;1.5em;1.5em;1.5em;1.5em;
+        font-style: italic;	
+        font-style: normal;
+        font-weight: bolder;
+	text-decoration: none;
+        text-transform: none;
+        text-shadow: 4px 4px 6px lightgreen ;	
+	
+	/*color: rgb(254,244,234);*/
+}
+
+section h1{
+       text-shadow: 10px 6px 8px lightgreen ;
+}	
+
+
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                                                                                                                                                                                                                                                                                                                                                           
+~                                                         
